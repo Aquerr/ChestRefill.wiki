@@ -1,0 +1,15 @@
+# Welcome to the ChestRefill wiki!
+
+## General
+**Chest Refill** is a plugin for minecraft's servers that use **SpongeForge**.
+
+With help of this plugin, you can simply set up refillable chests in the world which will regenerate themselfs after a specified time.
+
+Check the **menu below** or **menu on the right side** and get to know how everything works.
+
+## Menu
+
+* [Installation](https://github.com/Aquerr/ChestRefill/wiki/Installation)
+* [Creating refillable chests](https://github.com/Aquerr/ChestRefill/wiki/Creating-refillable-chests)
+* [Editing chests from the file](https://github.com/Aquerr/ChestRefill/wiki/Storage)
+* [Permissions](https://github.com/Aquerr/ChestRefill/wiki/Permissions)
