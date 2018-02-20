@@ -1,5 +1,5 @@
 ## Creating refillable chests
-Command = **/cr create**
+**Command** => **/cr create**
 
 To create a refilling chest you need to first place a normal chest somewhere in the world and place items in it which you want to regenerate.
 
@@ -10,7 +10,7 @@ The chest is now marked as a refillable chest and will restore its content after
 Now you can simply turn off creation mode by typing **/cr create** again.
 
 ## Updating refillable chest's content
-Command = **/cr update**
+**Command** => **/cr update**
 
 Let's say you want to update the contents of a chest and change items which are regenerating.
 
@@ -24,7 +24,7 @@ The chest will be updated with new items.
 **REMEMBER: if you want to add more items to the chest, the chest needs to have previous items in it too. Otherwise previously regenerating items will be substituted by new items.**
 
 ## Updating chest's time
-Command = **/cr time [time]** (time in seconds)
+**Command** => **/cr time [time]** (time in seconds)
 
 To change chest's time after which it will be refilled, you can simply use **/cr time \<time\>** command.
 
@@ -39,7 +39,7 @@ So if you want to change chest's time to 30min simply type **/cr time 1800** and
 **Remember to always turn off time mode so you won't change time for other chests**
 
 ## Removing refillable chests
-Command = **/cr remove**
+**Command** => **/cr remove**
 
 To remove a chest type **/cr remove** to toggle **removing mode**.
 Then right click a chest you want to remove.
