@@ -1,5 +1,3 @@
-***
-
 :house: [Home](https://github.com/Aquerr/ChestRefill/wiki)
 
 ***
@@ -17,5 +15,3 @@
 ***
 
 :closed_lock_with_key: [Permissions](https://github.com/Aquerr/ChestRefill/wiki/Permissions)
-
-***
