@@ -7,8 +7,6 @@ After preparing your chest, you need to type **/cr create** to toggle refilling 
 
 The chest is now marked as a refillable chest and will restore its content after **2min**. Don't worry, this time can be changed. :smile: 
 
-Now you can simply turn off creation mode by typing **/cr create** again.
-
 ## Updating refillable chest's content
 **Command** => **/cr update**
 
@@ -36,13 +34,10 @@ Here, parameter **600** is the seconds that will apply to the chest.
 
 So if you want to change chest's time to 30min simply type **/cr time 1800** and right click the chest.
 
-**Remember to always turn off time mode so you won't change time for other chests**
-
 ## Removing refillable chests
 **Command** => **/cr remove**
 
 To remove a chest type **/cr remove** to toggle **removing mode**.
 Then right click a chest you want to remove.
-Rememebr to **turn off** removing mode by typing **/cr remove** again or you may remove other chests as well if you right click them.
 
 A faster wa can be destroying a chest. It will also remove refilling chest from list. :smile:
