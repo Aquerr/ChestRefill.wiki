@@ -4,7 +4,7 @@
 
 With help of this plugin, you can simply set up refillable chests in the world which will regenerate themselfs after a specified time.
 
-Check the **menu below** or **menu on the right side** and get to know how everything works.
+Check the **menu below** or **menu on the right side** to get to know how everything works.
 
 ## Menu
 
