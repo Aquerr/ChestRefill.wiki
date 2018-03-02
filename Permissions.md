@@ -2,7 +2,7 @@ Here you can find all permissions for **Chest Refill**
 
 We recommend to avoid giving these permissions to the normal players as this plugin is mainly focused on admins.
 
-## List of Permissions 🔏
+## 🔏 List of Permissions 🔏
 
 | Command | Usage | Permission | Description |
 | :------------- |------|-------------| -----|
