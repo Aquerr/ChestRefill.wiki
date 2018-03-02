@@ -8,9 +8,9 @@ We recommend to avoid giving these permissions to the normal players as this plu
 | :------------- |------|-------------| -----|
 | All commands | `/cr` | `chestrefill` | Gives access to **all commands** |
 | Help Command | `/cr help` | `chestrefill.help` | Gives access help command |
-| List Command | `/cr list` | `chestrefill.list` | Shows the list of refillable chests. You can click on a chest to teleport to its location |
+| List Command | `/cr list` | `chestrefill.list` | Shows the list of refillable containers. You can click on a chest to teleport to its location |
 | Create Command | `/cr create` | `chestrefill.create` | Toggles creation mode |
 | Update Command | `/cr update` | `chestrefill.update` | Toggles update mode |
 | Remove Command | `/cr remove` | `chestrefill.remove` | Toggles removal mode |
-| Time Command | `/cr time <time>` | `chestrefill.time` | Toggles time mode. If time is provieded then the time will be set on the clicked chest. If time is not provieded then the time from clicked chest will be shown in the chat |
+| Time Command | `/cr time <time>` | `chestrefill.time` | Toggles time mode. **If time is provieded** then the time will be set on the clicked chest. **If time is not provieded** then the time from clicked chest will be shown in the chat |
 | Version Notify | Not a command | `chestrefill.version.notify` | Notifies a joining player about the new version of the plugin
