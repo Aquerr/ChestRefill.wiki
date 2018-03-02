@@ -6,4 +6,4 @@
 
 :file_folder: [Editing chests from the file](https://github.com/Aquerr/ChestRefill/wiki/Storage)
 
-:closed_lock_with_key: [Permissions](https://github.com/Aquerr/ChestRefill/wiki/Permissions)
+:closed_lock_with_key: [Permissions & Commands](https://github.com/Aquerr/ChestRefill/wiki/Permissions)
