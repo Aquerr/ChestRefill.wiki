@@ -19,7 +19,7 @@ For example, white wool will ba marked as a `"UnsafeDamage": 0` and green wool w
 ```
 {
   "chestrefill": {
-    "refillable-entities": {
+    "refillable-containers": {
       "(40, 73, 259)|c924daeb-7ca9-4dd1-8b50-b72683d7ee54": {
         "items": [
           {
