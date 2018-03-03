@@ -1,12 +1,5 @@
 In examples below, we have used **chest** as a **container**, but you can use anything you want.
 
-Currently available containers are:
-- Chest
-- Dispenser
-- Dropper
-- Hopper
-- Shulker-box
-
 ## Creating refillable chests
 **Command** => **/cr create**
 
