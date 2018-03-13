@@ -42,4 +42,4 @@ So if you want to change chest's time to 30min simply type **/cr time 1800** and
 To remove a chest type **/cr remove** to toggle **removing mode**.
 Then right click a chest you want to remove.
 
-A faster wa can be destroying a chest. It will also remove refilling chest from list. :smile:
+A faster way can be destroying a chest. It will also remove refilling chest from the list. :smile:
