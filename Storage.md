@@ -20,40 +20,51 @@ For example, white wool will ba marked as a `"UnsafeDamage": 0` and green wool w
 {
   "chestrefill": {
     "refillable-containers": {
-      "(40, 73, 259)|c924daeb-7ca9-4dd1-8b50-b72683d7ee54": {
+      "(-750, 4, -512)|82d12ce5-396d-4e66-b212-cc914ae342d4": {
+        "container-block-type": "minecraft:chest",
         "items": [
           {
-            "ContentVersion": 1,
-            "ItemType": "minecraft:log",
-            "Count": 64,
-            "UnsafeDamage": 0
+            "item": {
+              "ContentVersion": 1,
+              "ItemType": "minecraft:log",
+              "Count": 64,
+              "UnsafeDamage": 0
+            },
+            "chance": 1.0
           },
           {
-            "ContentVersion": 1,
-            "ItemType": "minecraft:wool",
-            "Count": 64,
-            "UnsafeDamage": 2
+            "item": {
+              "ContentVersion": 1,
+              "ItemType": "minecraft:wool",
+              "Count": 64,
+              "UnsafeDamage": 2
+            },
+            "chance": 1.0
           },
           {
-            "ContentVersion": 1,
-            "ItemType": "minecraft:planks",
-            "Count": 64,
-            "UnsafeDamage": 0
+            "item": {
+              "ContentVersion": 1,
+              "ItemType": "minecraft:planks",
+              "Count": 64,
+              "UnsafeDamage": 0
+            },
+            "chance": 1.0
           },
           {
-            "ContentVersion": 1,
-            "ItemType": "minecraft:gold_ore",
-            "Count": 64,
-            "UnsafeDamage": 0
-          },
-          {
-            "ContentVersion": 1,
-            "ItemType": "minecraft:wool",
-            "Count": 64,
-            "UnsafeDamage": 0
+            "item": {
+              "ContentVersion": 1,
+              "ItemType": "minecraft:gold_ore",
+              "Count": 64,
+              "UnsafeDamage": 0
+            },
+            "chance": 1.0
           }
         ],
-        "time": 180
+        "time": 120,
+        "one-item-at-time": false,
+        "replace-existing-items": true,
+        "hidden-if-no-items": false,
+        "hiding-block": "minecraft:dirt"
       }
     }
   }
