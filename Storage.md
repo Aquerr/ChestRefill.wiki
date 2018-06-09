@@ -16,6 +16,16 @@ For example, white wool will ba marked as a `"UnsafeDamage": 0` and green wool w
 
 `"time"` = time after which the chest will be refilled
 
+`"chance"` = Chance to get item. `1.0` = 100%. `0.2` = 20%.
+
+`"one-item-at-time"` = can be true/false. Tells the chest if it should regenerate only one **random** item.
+
+`"replace-existing-items"` = can be true/false. Tells the chest if it should replace existing items with new, regenerated ones.
+
+`"hidden-if-no-items"` = can be true/false. Tells the chest if it should hide if is empty.
+
+`"hiding-block"` = the block that chest is replaced with if the `hidden-if-no-items` is set to true.
+
 ```
 {
   "chestrefill": {
