@@ -1,13 +1,13 @@
 In examples below, we have used **chest** as a **container**, but you can use anything you want.
 
 ## Creating refillable chests
-**Command** => **/cr create**
+**Command** => **/cr create [name]**
 
 To create a refilling chest you need to first place a normal chest somewhere in the world and place items in it which you want to regenerate.
 
-After preparing your chest, you need to type **/cr create** to toggle refilling chest **creation mode** and then **right click on the chest** to convert it to refillable chest.
+After preparing your chest, you need to type **/cr create [<name>]** to toggle refilling chest **creation mode** and then **right click on the chest** to convert it to refillable chest. Take a note here that you don't need to type chest name if you don't want to. You can change your chest name later if you want.
 
-The chest is now marked as a refillable chest and will restore its content after **2min**. Don't worry, this time can be changed. :smile: 
+So, the chest is now marked as a refillable chest and will restore its content after **2min**. Don't worry, this time can be changed. :smile: 
 
 ## Updating refillable chest's content
 **Command** => **/cr update**
@@ -35,6 +35,11 @@ You can also type e.g. **/cr time 600** to toggle **time mode for setting chest 
 Here, parameter **600** is the seconds that will apply to the chest.
 
 So if you want to change chest's time to 30min simply type **/cr time 1800** and right click the chest.
+
+## Changing chest's name
+**Command** => **/cr setname [name]**
+
+To change your chest's name, simply type **/cr setname <name>** and right click your chest.
 
 ## Removing refillable chests
 **Command** => **/cr remove**
