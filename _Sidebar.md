@@ -2,7 +2,7 @@
 
 :floppy_disk: [Installation](https://github.com/Aquerr/ChestRefill/wiki/Installation)
 
-:package: [Creating refillable containers](https://github.com/Aquerr/ChestRefill/wiki/Creating-refillable-chests)
+📦 [Creating refillable containers](https://github.com/Aquerr/ChestRefill/wiki/Creating-refillable-chests)
 
 📄 [Creating kits](https://github.com/Aquerr/ChestRefill/wiki/Creating-kits)
 
