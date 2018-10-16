@@ -2,9 +2,9 @@
 
 :floppy_disk: [Installation](https://github.com/Aquerr/ChestRefill/wiki/Installation)
 
-📦 [Creating refillable containers](https://github.com/Aquerr/ChestRefill/wiki/Creating-refillable-chests)
+:package: [Creating refillable containers](https://github.com/Aquerr/ChestRefill/wiki/Creating-refillable-chests)
 
-📄 [Creating kits](https://github.com/Aquerr/ChestRefill/wiki/Creating-kits)
+:page_facing_up: [Creating kits](https://github.com/Aquerr/ChestRefill/wiki/Creating-kits)
 
 :file_folder: [Editing containers from the file](https://github.com/Aquerr/ChestRefill/wiki/Storage)
 
