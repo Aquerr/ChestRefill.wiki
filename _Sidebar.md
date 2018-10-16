@@ -4,6 +4,8 @@
 
 :package: [Creating refillable containers](https://github.com/Aquerr/ChestRefill/wiki/Creating-refillable-chests)
 
+📄 [Creating kits](https://github.com/Aquerr/ChestRefill/wiki/Creating-kits)
+
 :file_folder: [Editing containers from the file](https://github.com/Aquerr/ChestRefill/wiki/Storage)
 
 :closed_lock_with_key: [Permissions & Commands](https://github.com/Aquerr/ChestRefill/wiki/Permissions)
