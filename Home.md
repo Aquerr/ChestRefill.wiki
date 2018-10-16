@@ -10,5 +10,6 @@ Check the **menu below** or **menu on the right side** to get to know how everyt
 
 * [Installation](https://github.com/Aquerr/ChestRefill/wiki/Installation)
 * [Creating refillable chests](https://github.com/Aquerr/ChestRefill/wiki/Creating-refillable-chests)
+* [Editing containers from the file](https://github.com/Aquerr/ChestRefill/wiki/Storage)
 * [Editing chests from the file](https://github.com/Aquerr/ChestRefill/wiki/Storage)
 * [Permissions & Commands](https://github.com/Aquerr/ChestRefill/wiki/Permissions)
