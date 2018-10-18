@@ -22,4 +22,4 @@ To remove a kit type **/cr remove [name]**. Nothing more is needed. You are done
 ## List kits
 **Command** => **/cr kits**
 
-List all kits. Nothing strange about it. 😛
+I don't think I need to describe how does it work. 😛
