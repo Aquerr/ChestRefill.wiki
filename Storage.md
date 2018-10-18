@@ -4,7 +4,9 @@ The following code snippet below contains a simple refilling chest with **5 item
 
 **You can simply edit this file and the chest will be automatically updated.**
 
-`"items"` node contains a list of all items that are regenerating in the given chest.
+`"kit"` = name of the kit that should be used while regenerating this container. Kits are specified in the `kits.json` file. If `"kit"` node is empty (`"kit": ""`) then it will be ignored and `items` field will be used instead.
+
+`"items"` = contains a list of all items that are regenerating in the given chest.
 
 `"ItemType"` = item id, which you can easly change as you need
 
@@ -33,6 +35,7 @@ For example, white wool will ba marked as a `"UnsafeDamage": 0` and green wool w
       "(-750, 4, -512)|82d12ce5-396d-4e66-b212-cc914ae342d4": {
         "name": "My_Awesome_Chest",
         "container-block-type": "minecraft:chest",
+        "kit": "",
         "items": [
           {
             "item": {
