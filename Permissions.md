@@ -16,4 +16,8 @@ We recommend to avoid giving these permissions to the normal players as this plu
 | SetName Command | `/cr setnamne <name>` | `chestrefill.setname` | Allows changing container's name |
 | Refill Command | `/cr refill <name>` | `chestrefill.refill` | Force refills a container |
 | RefillAll Command | `/cr refillall` | `chestrefill.refillall` | Force refills all containers |
-| Version Notify | Not a command | `chestrefill.version.notify` | Notifies a joining player about the new version of the plugin
+| Kits Commands | ======= | `chestrefill.kit.kits` | Gives permissions to all kits commands |
+| Create Kit Command | `/cr createkit [name]` | `chestrefill.kit.create` | Toggles kit creation mode |
+| Remove Kit Command | `/cr removekit [name]` | `chestrefill.kit.remove` | Removes a kit |
+| Assign Kit Command | `/cr assignkit [name]` | `chestrefill.kit.assign` | Toggles assignment mode |
+| Version Notify | Not a command | `chestrefill.version.notify` | Notifies a joining player about the new version of the plugin |
