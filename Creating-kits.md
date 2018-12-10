@@ -12,7 +12,7 @@ You can also create kits manually by creating them directly in the file. You can
 ## Assign kit
 **Command** => **/cr assignkit [name]**
 
-After creating a kit comes time to assign/connect it to a chest. You can do it by typing **/cr assignkit [name]**. This toggles the **kit assignment mode**. Now right-click a chest that should refill items from chosen kit.
+After creating a kit, it comes time to assign/connect it to a chest. You can do it by typing **/cr assignkit [name]**. This toggles the **kit assignment mode**. Now right-click a chest that should refill items from chosen kit.
 
 ## Removing kits
 **Command** => **/cr removekit [name]**
