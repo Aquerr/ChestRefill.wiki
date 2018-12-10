@@ -1,7 +1,7 @@
 In examples below, we have used **chest** as a **container**, but you can use anything you want.
 
 ## Creating kits
-**Command** => **/cr create [name]**
+**Command** => **/cr createkit [name]**
 
 To create a kit you need to first place a normal chest somewhere in the world and place items in it which you want to regenerate.
 
