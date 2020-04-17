@@ -5,7 +5,7 @@ In examples below, we have used **chest** as a **container**, but you can use an
 
 To create a refilling chest you need to first place a normal chest somewhere in the world and place items in it which you want to regenerate.
 
-After preparing your chest, you need to type **/cr create [<name>]** to toggle refilling chest **creation mode** and then **right click on the chest** to convert it to refillable chest. Take a note here that you don't need to type chest name if you don't want to. You can change your chest name later if you want.
+After preparing your chest, you need to type **/cr create [name]** to toggle refilling chest **creation mode** and then **right click on the chest** to convert it to refillable chest. Take a note here that you don't need to type chest name if you don't want to. You can change your chest name later if you want.
 
 So, the chest is now marked as a refillable chest and will restore its content after **2min**. Don't worry, this time can be changed. :smile: 
 
