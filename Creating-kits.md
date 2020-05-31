@@ -7,7 +7,7 @@ To create a kit you need to first place a normal chest somewhere in the world an
 
 After preparing your chest, you need to type **/cr createkit [name]** to toggle **kit creation mode** and then **right click the chest** to create a new kit with chest content.
 
-You can also create kits manually by creating them directly in the file. You can find an example [here](https://github.com/Aquerr/ChestRefill/blob/master/src/main/resources/kits.json). More examples will be added soon.
+You can also create kits manually by creating them directly in the file. You can find an example [here](https://github.com/Aquerr/ChestRefill/blob/master/src/main/resources/example_kit.json). More examples will be added soon.
 
 ## Assign kit
 **Command** => **/cr assignkit [name]**
