@@ -2,7 +2,7 @@ Here you can find all permissions for **Chest Refill**
 
 We recommend to avoid giving these permissions to the normal players as this plugin should be mainly used by admins.
 
-**Actual for 1.6.0**
+**Actual for 1.6.1**
 
 ## 🔏 List of Permissions 🔏
 
@@ -14,6 +14,7 @@ We recommend to avoid giving these permissions to the normal players as this plu
 | Create Command | `/cr create <name>` | `chestrefill.create` | Toggles creation mode |
 | Update Command | `/cr update` | `chestrefill.update` | Toggles update mode |
 | Remove Command | `/cr remove` | `chestrefill.remove` | Toggles removal mode |
+| Set Open Message Command | `/cr setopenmessage` | `chestrefill.command.setopenmesssage` | Sets container's open message
 | Time Command | `/cr time <time>` | `chestrefill.time` | Toggles time mode. **If time is provieded** then the time will be set on the clicked chest. **If time is not provieded** then the time from clicked chest will be shown in the chat |
 | SetName Command | `/cr setnamne <name>` | `chestrefill.setname` | Allows changing container's name |
 | SearchAndCreate Command | `/cr searchandcreate [<restoreTime>] [<requiredPermission>]` | `chestrefill.command.scanandcreate` | Searches for containers in the selected zone (with wand) and converts them to refillable containers.
