@@ -28,6 +28,14 @@ For example, white wool will ba marked as a `"UnsafeDamage": 0` and green wool w
 
 `"hiding-block"` = the block that chest is replaced with if the `hidden-if-no-items` is set to true.
 
+`"has-been-opened"` = determines if the container has already been opened. Used together with `first-open-message`.
+
+`"first-open-message"` = the message that should be displayed when container is opened for the first time.
+
+`"open-message"` = the message that should be displayed each time container is opened.
+
+`"place-items-in-random-slots"` = determines if items should be placed in random slots or from the beginning (top left corner).
+
 ```
 {
   "chestrefill": {
@@ -78,7 +86,11 @@ For example, white wool will ba marked as a `"UnsafeDamage": 0` and green wool w
         "one-item-at-time": false,
         "replace-existing-items": true,
         "hidden-if-no-items": false,
-        "hiding-block": "minecraft:dirt"
+        "hiding-block": "minecraft:dirt",
+        "has-been-opened": false,
+        "first-open-message": "Hurray! You are first who opened this chest!",
+        "open-message": "You have opened the refillable container!",
+        "place-items-in-random-slots": false
       }
     }
   }
