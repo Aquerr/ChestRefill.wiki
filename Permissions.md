@@ -21,7 +21,7 @@ We recommend to avoid giving these permissions to the normal players as this plu
 | SearchAndCreate Command | `/cr searchandcreate [<restoreTime>] [<requiredPermission>]` | `chestrefill.command.scanandcreate` | Searches for containers in the selected zone (with wand) and converts them to refillable containers.
 | Refill Command | `/cr refill <name>` | `chestrefill.command.refill` | Force refills a container |
 | RefillAll Command | `/cr refillall` | `chestrefill.command.refillall` | Force refills all containers |
-| Kits Commands | ======= | `chestrefill.command.kit.kits` | Gives permissions to all kits commands |
+| Kits Commands | ======= | `chestrefill.command.kit.kits` | Lists available kits |
 | Create Kit Command | `/cr createkit [name]` | `chestrefill.command.kit.create` | Toggles kit creation mode |
 | Remove Kit Command | `/cr removekit [name]` | `chestrefill.command.kit.remove` | Removes a kit |
 | Assign Kit Command | `/cr assignkit [name]` | `chestrefill.command.kit.assign` | Toggles assignment mode |
