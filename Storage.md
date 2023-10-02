@@ -4,7 +4,7 @@ The following code snippet below contains a simple refilling chest with **5 item
 
 **You can simply edit this file and the chest will be automatically updated.**
 
-`"item-provider"` = the way items are provided to the inventory. Can be `SELF`, `KIT` or `LOOT_TABLE`. `location` determines the name of the kit/loot_table.
+`"item-provider"` = the way items are provided to the inventory. `type` can be `SELF`, `KIT` or `LOOT_TABLE`. `location` determines the name of the kit/loot_table.
 
 `"items"` = contains a list of all items that are regenerating in the given chest.
 
