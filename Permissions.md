@@ -25,6 +25,7 @@ We recommend to avoid giving these permissions to the normal players as this plu
 | Create Kit Command | `/cr createkit [name]` | `chestrefill.command.kit.create` | Toggles kit creation mode |
 | Remove Kit Command | `/cr removekit [name]` | `chestrefill.command.kit.remove` | Removes a kit |
 | Assign Kit Command | `/cr assignkit [name]` | `chestrefill.command.kit.assign` | Toggles assignment mode |
+| Assign Loot Table Command | `/cr assign_loot_table <loot_table>` | `chestrefill.command.loottable.assign` | Toggles loot table assignment mode | 
 | Wand Command | `/cr wand` | `chestrefill.command.wand` | Gives you Chest Refill Wand |
 | Deselect Command | `/cr desel` | `chestrefill.command.deselect` | Clears wand selection points |
 | SetPlaceInRandomSlots Command | `/cr set_place_items_in_random_slots` | `chestrefill.command.setplaceitemsinrandomslots` | Makes container refill items in random slots |
