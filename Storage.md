@@ -41,7 +41,7 @@ For example, white wool will ba marked as a `"UnsafeDamage": 0` and green wool w
   "chestrefill": {
     "refillable-containers": {
       "(178, 67, -57)|41d1455e-882f-4b1d-a3a0-435c27f4605f": {
-        "name": "TEST",
+        "name": "My Awesome Chest",
         "container-block-type": "minecraft:chest",
         "item-provider": {
           "type": "LOOT_TABLE",
