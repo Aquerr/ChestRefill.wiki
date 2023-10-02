@@ -40,10 +40,13 @@ For example, white wool will ba marked as a `"UnsafeDamage": 0` and green wool w
 {
   "chestrefill": {
     "refillable-containers": {
-      "(-750, 4, -512)|82d12ce5-396d-4e66-b212-cc914ae342d4": {
-        "name": "My_Awesome_Chest",
+      "(178, 67, -57)|41d1455e-882f-4b1d-a3a0-435c27f4605f": {
+        "name": "TEST",
         "container-block-type": "minecraft:chest",
-        "kit": "",
+        "item-provider": {
+          "type": "LOOT_TABLE",
+          "location": "minecraft:chests/igloo_chest"
+        },
         "items": [
           {
             "item": {
@@ -82,15 +85,16 @@ For example, white wool will ba marked as a `"UnsafeDamage": 0` and green wool w
             "chance": 1.0
           }
         ],
-        "time": 120,
+        "time": 10,
         "one-item-at-time": false,
         "replace-existing-items": true,
-        "hidden-if-no-items": false,
+        "hidden-if-no-items": true,
         "hiding-block": "minecraft:dirt",
-        "has-been-opened": false,
-        "first-open-message": "Hurray! You are first who opened this chest!",
-        "open-message": "You have opened the refillable container!",
-        "place-items-in-random-slots": false
+        "required-permission": "",
+        "has-been-opened": true,
+        "place-items-in-random-slots": true,
+        "open-message": "\"",
+        "first-open-message": ""
       }
     }
   }
