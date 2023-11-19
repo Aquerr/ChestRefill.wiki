@@ -9,6 +9,7 @@ Check out the **menu below** or **menu on the right side** to get to know how ev
 ## Menu
 
 * [Installation](https://github.com/Aquerr/ChestRefill/wiki/Installation)
+* [Configuration](https://github.com/Aquerr/ChestRefill/wiki/Configuration)
 * [Creating refillable chests](https://github.com/Aquerr/ChestRefill/wiki/Creating-refillable-chests)
 * [Creating kits](https://github.com/Aquerr/ChestRefill/wiki/Creating-kits)
 * [Editing containers from the file](https://github.com/Aquerr/ChestRefill/wiki/Storage)
