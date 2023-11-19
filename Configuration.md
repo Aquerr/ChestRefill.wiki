@@ -13,4 +13,4 @@ language-tag=en_US
 version-check=true
 ```
 
-**Next page: [Power System](https://github.com/Aquerr/ChestRefill/wiki/Creating-refillable-chests)**
+**Next page: [Creating Refillable Containers](https://github.com/Aquerr/ChestRefill/wiki/Creating-refillable-chests)**
