@@ -12,5 +12,3 @@ language-tag=en_US
 # Also, it informs players with "chestrefill.version.notify" permission about new version available when they join the game.
 version-check=true
 ```
-
-**Next page: [Creating Refillable Containers](https://github.com/Aquerr/ChestRefill/wiki/Creating-refillable-chests)**
