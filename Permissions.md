@@ -15,7 +15,7 @@ We recommend to avoid giving these permissions to the normal players as this plu
 | Update Command | `/cr update` | `chestrefill.command.update` | Toggles update mode |
 | Info Command | `/cr info` | `chestrefill.command.info` | Toggle info mode |
 | Remove Command | `/cr remove` | `chestrefill.remove` | Toggles removal mode |
-| Set Open Message Command | `/cr setopenmessage` | `chestrefill.command.setopenmesssage` | Sets container's open message
+| Set Open Message Command | `/cr setopenmessage [<message>]` | `chestrefill.command.setopenmesssage` | Sets container's open message
 | Time Command | `/cr time <time>` | `chestrefill.command.time` | Toggles time mode. The provided time will be set on a clicked container. |
 | SetName Command | `/cr setnamne <name>` | `chestrefill.command.setname` | Allows changing container's name |
 | SearchAndCreate Command | `/cr searchandcreate [<restoreTime>] [<requiredPermission>]` | `chestrefill.command.scanandcreate` | Searches for containers in the selected zone (with wand) and converts them to refillable containers.
