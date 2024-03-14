@@ -2,7 +2,7 @@ Here you can find all permissions for **Chest Refill**
 
 We recommend to avoid giving these permissions to the normal players as this plugin should be mainly used by admins.
 
-**Actual for 2.0.0**
+**Actual for 2.0.1**
 
 ## 🔏 List of Permissions 🔏
 
@@ -30,4 +30,5 @@ We recommend to avoid giving these permissions to the normal players as this plu
 | Deselect Command | `/cr desel` | `chestrefill.command.deselect` | Clears wand selection points |
 | SetPlaceInRandomSlots Command | `/cr set_place_items_in_random_slots` | `chestrefill.command.setplaceitemsinrandomslots` | Makes container refill items in random slots |
 | SetHiddenIfNoItems Command | `/cr set_hidden_if_no_items` | `chestrefill.command.sethiddenifnoitems` | Makes container hidden when it is empty |
+| SetHidingBlock Command | `/cr set_hiding_block <hiding_block>` | `chestrefill.command.sethidingblock` | Sets block that will be used when container is hidden when it has 0 items |
 | Version Notify | Not a command | `chestrefill.version.notify` | Notifies a joining player about the new version of the plugin |
