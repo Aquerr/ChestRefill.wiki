@@ -28,7 +28,7 @@ We recommend to avoid giving these permissions to the normal players as this plu
 | Assign Loot Table Command | `/cr assign_loot_table <loot_table>` | `chestrefill.command.loottable.assign` | Toggles loot table assignment mode | 
 | Wand Command | `/cr wand` | `chestrefill.command.wand` | Gives you Chest Refill Wand |
 | Deselect Command | `/cr desel` | `chestrefill.command.deselect` | Clears wand selection points |
-| SetPlaceInRandomSlots Command | `/cr set_place_items_in_random_slots` | `chestrefill.command.setplaceitemsinrandomslots` | Makes container refill items in random slots |
-| SetHiddenIfNoItems Command | `/cr set_hidden_if_no_items` | `chestrefill.command.sethiddenifnoitems` | Makes container hidden when it is empty |
+| SetPlaceInRandomSlots Command | `/cr set_place_items_in_random_slots <value>` | `chestrefill.command.setplaceitemsinrandomslots` | Makes container refill items in random slots |
+| SetHiddenIfNoItems Command | `/cr set_hidden_if_no_items <value>` | `chestrefill.command.sethiddenifnoitems` | Makes container hidden when it is empty |
 | SetHidingBlock Command | `/cr set_hiding_block <hiding_block>` | `chestrefill.command.sethidingblock` | Sets block that will be used when container is hidden when it has 0 items |
 | Version Notify | Not a command | `chestrefill.version.notify` | Notifies a joining player about the new version of the plugin |
